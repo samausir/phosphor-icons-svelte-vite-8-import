@@ -8,11 +8,12 @@ Install the packages and run `pnpm run dev --force`.
 
 Optimizing dependencies fails with:
 
-> (!) Failed to run dependency scan. Skipping dependency pre-bundling. Error:   Failed to scan for dependencies from entries:
+```sh
+(!) Failed to run dependency scan. Skipping dependency pre-bundling. Error:   Failed to scan for dependencies from entries:
   /Users/samir/Projects/phosphor-icons-svelte-vite-8-import/src/routes/+layout.svelte
 /Users/samir/Projects/phosphor-icons-svelte-vite-8-import/src/routes/+page.svelte
 
-  Build failed with 1 error:
+   Build failed with 1 error:
 
 [RESOLVE_ERROR] Error: Could not resolve 'phosphor-icons-svelte/IconMagnifyingGlassRegular.svelte' in virtual-module:/Users/samir/Projects/phosphor-icons-svelte-vite-8-import/src/routes/+page.svelte?id=0
    ╭─[ virtual-module:/Users/samir/Projects/phosphor-icons-svelte-vite-8-import/src/routes/+page.svelte?id=0:4:8 ]
@@ -20,6 +21,7 @@ Optimizing dependencies fails with:
  4 │ import 'phosphor-icons-svelte/IconMagnifyingGlassRegular.svelte'
    │        ────────────────────────────┬────────────────────────────
    │                                    ╰────────────────────────────── Package subpath is not defined by exports
+```
 
 ## What should happen instead
 
